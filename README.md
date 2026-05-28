@@ -21,7 +21,7 @@ This project is an end-to-end fraud detection system built using Machine Learnin
 
 ## Dataset
 
-The project uses the Credit Card Fraud Detection dataset containing anonymized transaction features.
+The project uses the Credit Card Fraud Detection dataset containing anonymized transaction features which is available on kaggle.
 
 Dataset shape:
 
